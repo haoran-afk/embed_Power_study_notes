@@ -1,0 +1,255 @@
+{
+  "main": {
+    "id": "63dc7e9e529ea2b0",
+    "type": "split",
+    "children": [
+      {
+        "id": "84c815ccfde8c828",
+        "type": "tabs",
+        "dimension": 46.84305472038485,
+        "children": [
+          {
+            "id": "20c2aade78811c9a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "embed_Power_DCDC_study_notes/Buck电路.md",
+                "mode": "source",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Buck电路"
+            }
+          }
+        ]
+      },
+      {
+        "id": "4bc7333d1156c73c",
+        "type": "tabs",
+        "dimension": 36.98135898977751,
+        "children": [
+          {
+            "id": "200b77eb4abbeba9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "embed_Power_DCDC_study_notes/Buck电路.md",
+                "mode": "preview",
+                "source": true
+              },
+              "icon": "lucide-file",
+              "title": "Buck电路"
+            }
+          },
+          {
+            "id": "12e00188c166bc4f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "embed_Power_Component_study_notes/伏秒平衡.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "伏秒平衡"
+            }
+          }
+        ]
+      },
+      {
+        "id": "ed41dd99f926a375",
+        "type": "tabs",
+        "dimension": 16.175586289837643,
+        "children": [
+          {
+            "id": "81e7e59a195332e6",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "关系图谱"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "42c845a402f7a89e",
+    "type": "split",
+    "children": [
+      {
+        "id": "af868cbca1e813f0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c409ddb6b8272681",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "b6fbb52e84149082",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "82b0f034f19116e0",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "right": {
+    "id": "02dc7c871973f4e7",
+    "type": "split",
+    "children": [
+      {
+        "id": "b38edfea7a5fe3ef",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ec40ea03240e3776",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "c368d3d3d0317d60",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "83aad5b29059ce99",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "fd1b685c8391227c",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "eabf8b726f5f683d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "workspaces:管理工作区布局": false
+    }
+  },
+  "active": "81e7e59a195332e6",
+  "lastOpenFiles": [
+    "embed_Power_Component_study_notes/伏秒平衡.md",
+    "embed_Power_DCDC_study_notes/Buck电路.md",
+    "Pasted image 20260423214038.png",
+    "Pasted image 20260423213921.png",
+    "embed_Power_DCDC_study_notes/Drawing 2026-04-23 21.24.28.excalidraw.md",
+    "embed_Power_DCDC_study_notes/Drawing 2026-04-23 21.24.45.excalidraw.md",
+    "未命名.base",
+    "欢迎.md",
+    "embed_Power_Component_study_notes/未命名",
+    "embed_Power_ACDC_study_notes",
+    "embed_Power_DCDC_study_notes",
+    "创建链接.md",
+    "embed_Power_Component_study_notes"
+  ]
+}
