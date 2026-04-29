@@ -1,20 +1,18 @@
 # ============== Obsidian 专用忽略规则 ==============
 # 本地工作区布局（不同设备会冲突，不需要提交）
-.obsidian/workspace.json
-.obsidian/workspace.json.backup
+embed_Power_study_notes/.obsidian/workspace.json
+embed_Power_study_notes/.obsidian/workspace.json.backup
 
 # 缓存、备份、历史记录（纯本地文件，没必要提交）
-.obsidian/cache/
-.obsidian/backup/
-.obsidian/history/
-.obsidian/untracked-files/
+embed_Power_study_notes/.obsidian/cache/
+embed_Power_study_notes/.obsidian/backup/
+embed_Power_study_notes/.obsidian/history/
+embed_Power_study_notes/.obsidian/untracked-files/
+embed_Power_study_notes/.obsidian/plugins/
 
-# 第三方插件的本地数据（插件本身可提交，但缓存不用）
-.obsidian/plugins/*/data/
-.obsidian/plugins/*/cache/
+embed_Power_study_notes/模版文件/
 
 # 其他无关文件
 *.tmp
 *.log
 .DS_Store
-Thumbs.db
